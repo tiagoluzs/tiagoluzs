@@ -46,10 +46,10 @@ My mission: **build not only high-performing systems, but also high-performing t
 
 ## 🌐 Languages  
 
-![English](https://img.shields.io/badge/🇬🇧%20English-Fluent%20%2F%20Native--level-blue)  
-![Portuguese](https://img.shields.io/badge/🇧🇷%20Portuguese-Native-green)  
-![Spanish](https://img.shields.io/badge/🇪🇸%20Spanish-Intermediate-yellow)  
-![German](https://img.shields.io/badge/🇩🇪%20German-Basic-lightgrey)  
+![English](https://img.shields.io/badge/us%20English-Fluent-blue) 
+![Portuguese](https://img.shields.io/badge/br%20Portuguese-Native-green)  
+![Spanish](https://img.shields.io/badge/es%20Spanish-Intermediate-yellow)  
+![German](https://img.shields.io/badge/de%20German-Basic-lightgrey)  
 
 ---
 
