@@ -58,8 +58,8 @@ My mission: **build not only high-performing systems, but also high-performing t
 
 ## 📊 GitHub Stats  
 
-![Tiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=tiagoluzs&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoluzs&layout=compact&theme=tokyonight)  
+![Tiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=tiagoluzs&show_icons=true&theme=dracula)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoluzs&layout=compact&theme=dracula)  
 
 ---
 
