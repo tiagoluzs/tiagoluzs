@@ -41,7 +41,9 @@ My mission: **build not only high-performing systems, but also high-performing t
 - 💡 **Innovation**: AI, automation, and modern SaaS platforms  
 - 🎓 **Continuous Learning**: Always exploring new technologies & paradigms  
 - 🤝 **Collaboration**: Building high-impact teams and solutions  
-- 🌱 **Mentorship**: Guiding engineers and fostering technical excellence  
+- 🌱 **Mentorship**: Guiding engineers and fostering technical excellence
+- 🎹 **Music**: Passionate pianist (south american music / jazz). 
+- 📚 **Reading**: Avid reader of technology, management, history and philosophy. 
 
 ---
 
