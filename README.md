@@ -49,7 +49,12 @@ My mission: **build not only high-performing systems, but also high-performing t
 - 🇬🇧 **English**: Fluent / Native-level  
 - 🇧🇷 **Portuguese**: Native  
 - 🇪🇸 **Spanish**: Intermediate  
-- 🇩🇪 **German**: Basic   
+- 🇩🇪 **German**: Basic
+
+![English](https://img.shields.io/badge/🇬🇧%20English-Fluent%20%2F%20Native--level-blue)  
+![Portuguese](https://img.shields.io/badge/🇧🇷%20Portuguese-Native-green)  
+![Spanish](https://img.shields.io/badge/🇪🇸%20Spanish-Intermediate-yellow)  
+![German](https://img.shields.io/badge/🇩🇪%20German-Basic-lightgrey)  
 
 ---
 
