@@ -29,8 +29,9 @@ My mission: **build not only high-performing systems, but also high-performing t
 **Cloud & DevOps**: Docker, Kubernetes, Jenkins  
 - AWS (EC2, RDS, S3, Lambda, CloudFront, IAM)  
 - Oracle Cloud (OCI, OKE, Object/File Storage)  
-- XenServer, Linux-based orchestration  
-**Infra & Monitoring**: Linux (Oracle Linux, CentOS, Slackware, RedHat), Zabbix, Bacula, New Relic
+- XenServer, Linux-based orchestration
+  
+**Infra & Monitoring**: Linux (Oracle Linux, CentOS, Slackware, RedHat), Zabbix, Bacula, New Relic  
 **AI & Data**: LLMs (OpenAI, Anthropic, Llama, DeepSeek), LangChain, RAG pipelines, Neo4j, semantic search, NLP pipelines  
 **Other**: REST APIs, GraphQL, OAuth2, JWT, Microservices, Agile (Scrum, Kanban)  
 
