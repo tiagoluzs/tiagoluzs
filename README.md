@@ -1,38 +1,38 @@
 # 👋 Hi, I'm Tiago Luz  
 
 ## 🚀 About Me  
-I’m a **Software Engineering Manager & Architect** with over **25 years in software development**—including 15+ years architecting **scalable, high-performance, and cloud-native applications**.  
+I’m a **Software Developer, Engineering Manager & Architect** with over **25 years in software development**—including 15+ years architecting **scalable, high-performance, and cloud-native applications**.  
 
 Currently, I lead cross-functional teams at **Tolv**, building **AI-powered SaaS platforms** and **enterprise-grade solutions**.  
-I remain hands-on in architecture and development, specializing in **Node.js backends, Angular/React frontends, resilient databases, and cloud-native infrastructures**.  
+I remain hands-on in architecture and development, specializing in **Node.js backends, Angular frontends, resilient databases, and cloud-native infrastructures**.  
 
-Beyond technology, I bring **certified expertise in cloud architecture** (AWS, Oracle Cloud), **enterprise Java development**, and **advanced agile leadership** (Scrum certifications).  
-My mission: **build not only high-performing systems, but also high-performing teams**.  
+Beyond technology, I bring **certified expertise in cloud architecture** (AWS, Oracle Cloud), **advanced agile leadership** (with advanced Scrum certifications).  
+My mission: **build not only high-performing systems, but also high-performing teams, for high-performing products**.  
 
 ---
 
 ## 💼 Career Highlights  
-- 🏗 **SaaS Architect** → Designed and launched **multi-tenant platforms** (TolvNow, TolvDesk, TolvFAQ, TolvShot) serving thousands of users in LATAM, US & Europe  
+- 🏗 **SaaS Architect** → Designed and launched **multi-tenant platforms** (Tolvnow, Tolvdesk, Tolvfaq, Tolvshot) serving thousands of users in LATAM, US & Europe  
 - ☁️ **Cloud Migrations** → Led mission-critical migrations from **on-premises to AWS & OCI**, ensuring resilience and cost optimization  
 - 🎧 **Streaming Platforms** → Delivered large-scale **media & music streaming platforms** (Rádio Terra, Rádio Connect, Fluxo) with high concurrency  
-- 🛒 **E-commerce & B2B** → Co-founded and built SaaS marketplaces (FastCompras, Madelei) integrating **payments, logistics & analytics**  
+- 🛒 **E-commerce & B2B** → Co-founded and built SaaS marketplaces integrating **payments, logistics & analytics**  
 - 🤖 **AI & LLMs** → Designed intelligent **chatbots and RAG pipelines** using OpenAI, Anthropic, Llama, DeepSeek, LangChain & Neo4j  
 
 ---
 
 ## 🛠️ Technology Stack  
 
-**Backend**: Node.js, Express.js, Java (JEE, Spring Boot), PHP  
-**Frontend**: Angular, React, Vue.js, TypeScript, JavaScript, jQuery  
-**Databases**: MongoDB, MySQL/MariaDB, PostgreSQL, Neo4j (graph & vector), Elasticsearch, Redis  
-**Messaging & Streaming**: RabbitMQ, Kafka, WebSockets, SMTP/Email pipelines  
-**Cloud & DevOps**: Docker, Kubernetes, Jenkins, GitHub Actions,  
+**Backend**: Node.js, Express.js, Java, PHP  
+**Frontend**: Angular, TypeScript, JavaScript, jQuery  
+**Databases**: MongoDB, MySQL/MariaDB, Neo4j (graph & vector), Elasticsearch, Redis  
+**Messaging & Streaming**: RabbitMQ, WebSockets, SMTP/Email pipelines  
+**Cloud & DevOps**: Docker, Kubernetes, Jenkins  
 - AWS (EC2, RDS, S3, Lambda, CloudFront, IAM)  
 - Oracle Cloud (OCI, OKE, Object/File Storage)  
 - XenServer, Linux-based orchestration  
-**Infra & Monitoring**: Linux (Debian, Ubuntu, CentOS), Zabbix, Prometheus, Grafana, Bacula, ELK Stack  
+**Infra & Monitoring**: Linux (Oracle Linux, CentOS, Slackware, RedHat), Zabbix, Bacula, New Relic
 **AI & Data**: LLMs (OpenAI, Anthropic, Llama, DeepSeek), LangChain, RAG pipelines, Neo4j, semantic search, NLP pipelines  
-**Other**: REST APIs, GraphQL, OAuth2, JWT, Microservices, Agile (Scrum, Kanban, SAFe)  
+**Other**: REST APIs, GraphQL, OAuth2, JWT, Microservices, Agile (Scrum, Kanban)  
 
 ---
 
@@ -41,6 +41,15 @@ My mission: **build not only high-performing systems, but also high-performing t
 - 🎓 **Continuous Learning**: Always exploring new technologies & paradigms  
 - 🤝 **Collaboration**: Building high-impact teams and solutions  
 - 🌱 **Mentorship**: Guiding engineers and fostering technical excellence  
+
+---
+
+## 🌐 Languages  
+
+- 🇬🇧 **English**: Fluent / Native-level  
+- 🇧🇷 **Portuguese**: Native  
+- 🇪🇸 **Spanish**: Intermediate  
+- 🇩🇪 **German**: Basic   
 
 ---
 
