@@ -1,73 +1,90 @@
-# 👋 Hi, I'm Tiago Luz  
+# 👋 Hi, I'm Tiago Luz
 
-## 🚀 About Me  
-I’m a **Software Developer, Engineering Manager & Architect** with over **25 years in software development**—including 15+ years architecting **scalable, high-performance, and cloud-native applications**.  
+## 🚀 About Me
 
-Currently, I lead cross-functional teams at **Tolv**, building **AI-powered SaaS platforms** and **enterprise-grade solutions**.  
-I remain hands-on in architecture and development, specializing in **Node.js backends, Angular frontends, resilient databases, and cloud-native infrastructures**.  
+I'm a **Software Engineer, Engineering Manager & Architect** based in Porto Alegre, Brazil, with **25+ years of experience** across SaaS, e-commerce, and media platforms.
 
-Beyond technology, I bring **certified expertise in cloud architecture** (AWS, Oracle Cloud), **advanced agile leadership** (with advanced Scrum certifications).  
-My mission: **build not only high-performing systems, but also high-performing teams, for high-performing products**.  
+At **Tolv**, I combine hands-on development with software architecture, product decisions, and engineering leadership. My work spans **distributed systems, cloud-native modernization, applied AI, and team development**.
 
----
+I hold the **CNCF Kubestronaut** designation and advanced Scrum.org certifications, including **PSM III** and **PSPO III**. I enjoy turning complex technical and business problems into practical, maintainable solutions.
 
-## 💼 Career Highlights  
-- 🏗 **SaaS Architect** → Designed and launched **multi-tenant platforms** (Tolvnow, Tolvdesk, Tolvfaq, Tolvshot) serving thousands of users in LATAM, US & Europe  
-- ☁️ **Cloud Migrations** → Led mission-critical migrations from **on-premises to AWS & OCI**, ensuring resilience and cost optimization  
-- 🎧 **Streaming Platforms** → Delivered large-scale **media & music streaming platforms** (Rádio Terra, Rádio Connect, Fluxo) with high concurrency  
-- 🛒 **E-commerce & B2B** → Co-founded and built SaaS marketplaces integrating **payments, logistics & analytics**  
-- 🤖 **AI & LLMs** → Designed intelligent **chatbots and RAG pipelines** using OpenAI, Anthropic, Llama, DeepSeek, LangChain & Neo4j  
+My mission: **build reliable systems, capable teams, and products that solve real problems**.
 
 ---
 
-## 🛠️ Technology Stack  
+## 💼 Career Highlights
 
-**Backend**: Node.js, Express.js, Java, PHP  
-**Frontend**: Angular, TypeScript, JavaScript, jQuery  
-**Databases**: MongoDB, MySQL/MariaDB, Neo4j (graph & vector), Elasticsearch, Redis  
-**Messaging & Streaming**: RabbitMQ, WebSockets, SMTP/Email pipelines  
-**Cloud & DevOps**: Docker, Kubernetes, Jenkins  
-- AWS (EC2, RDS, S3, Lambda, CloudFront, IAM)  
-- Oracle Cloud (OCI, OKE, Object/File Storage)  
-- XenServer, Linux-based orchestration
-  
-**Infra & Monitoring**: Linux (Oracle Linux, CentOS, Slackware, RedHat), Zabbix, Bacula, New Relic  
-**AI & Data**: LLMs (OpenAI, Anthropic, Llama, DeepSeek), LangChain, RAG pipelines, Neo4j, semantic search, NLP pipelines  
-**Other**: REST APIs, GraphQL, OAuth2, JWT, Microservices, Agile (Scrum, Kanban)  
+- 🏗 **SaaS Modernization** → Led the evolution of a PHP/MySQL monolith into **40+ independently scalable services** using Node.js, TypeScript, Angular, MongoDB, RabbitMQ, and Redis
+- ☁️ **Cloud-Native Infrastructure** → Migrated colocated infrastructure toward **Oracle Kubernetes Engine**, using Docker, Kubernetes, Terraform, Ansible, Argo CD, and GitOps practices
+- 🤖 **AI & LLM Applications** → Developed configurable customer-service agents with dynamic prompts, semantic retrieval, tool calling, and integrations with CRM, ticketing, and external APIs
+- 📨 **Distributed Systems** → Designed asynchronous RabbitMQ workflows for business events, tenant-aware notifications, and independent email delivery
+- 🎧 **Offline-First Software** → Built a resilient Java audio player for distributed retail environments, with local scheduling, asset validation, and centralized operational reporting
+- 🌱 **Engineering Leadership** → Recruited, onboarded, mentored, and trained engineers while introducing iterative delivery, feedback practices, and consistent quality standards
 
 ---
 
-## 🌟 Passion Areas  
-- 💡 **Innovation**: AI, automation, and modern SaaS platforms  
-- 🎓 **Continuous Learning**: Always exploring new technologies & paradigms  
-- 🤝 **Collaboration**: Building high-impact teams and solutions  
-- 🌱 **Mentorship**: Guiding engineers and fostering technical excellence
-- 🎹 **Music**: Passionate pianist (south american music / jazz). 
-- 📚 **Reading**: Avid reader of technology, management, history and philosophy. 
+## 🛠️ Technology Stack
+
+**Languages & Frameworks**: TypeScript, JavaScript, Node.js, Express, NestJS, Angular, React, PHP, Java, Python, FastAPI
+
+**Data & Messaging**: MongoDB, MySQL/MariaDB, PostgreSQL, Elasticsearch, Redis, Neo4j, RabbitMQ
+
+**Cloud & Delivery**: Docker, Kubernetes, Oracle Cloud Infrastructure, AWS, Google Cloud, Terraform, Ansible, Helm, Argo CD, Bitbucket Pipelines, GitHub Actions, Linux
+
+**Architecture & Security**: Distributed systems, REST APIs, event-driven architecture, JWT, authorization, TLS, rate limiting, Infrastructure as Code, GitOps
+
+**AI-Assisted Engineering**: LLM agents, RAG, semantic search, LangChain, tool calling, reusable agent skills, Claude Code, Codex
+
+**Quality**: Jest, Supertest, linters, code review, regression testing
 
 ---
 
-## 🌐 Languages  
+## 🏅 Certifications & Professional Development
 
-![Portuguese](https://img.shields.io/badge/br%20Portuguese-Native-green)  
-![English](https://img.shields.io/badge/us%20English-Fluent-blue)  
-![Spanish](https://img.shields.io/badge/ar%20Spanish-Intermediate-yellow)  
-![German](https://img.shields.io/badge/de%20German-Basic-lightgrey)  
+- ☸️ **CNCF Kubestronaut**
+- 🔐 **CKS**, **CKA**, **CKAD**, **KCSA**, **KCNA**, and **PCA**
+- ☕ **Oracle Certified Professional: Java SE 11 Developer**
+- ☁️ Oracle Cloud Infrastructure architecture, development, and cloud operations credentials
+- 🧭 Completed the full **Scrum.org certification catalog available in 2021**, including **PSM III** and **PSPO III**
 
----
-
-## 📊 GitHub Stats  
-
-![Tiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=tiagoluzs&show_icons=true&theme=dracula)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoluzs&layout=compact&theme=dracula)  
+See my verified badges on [Credly](https://www.credly.com/users/tiago-luz/badges/credly).
 
 ---
 
-## 📫 Connect with Me  
+## 🌟 Passion Areas
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/tiagoluzs/)  
-- 🐙 [GitHub](https://github.com/tiagoluzs)  
+- 💡 **Innovation**: Applied AI, automation, distributed systems, and modern SaaS platforms
+- 🎓 **Continuous Learning**: Deepening cloud-native, security, architecture, and software engineering knowledge
+- 🤝 **Collaboration**: Connecting engineering decisions with customer and product needs
+- 🌱 **Mentorship**: Helping engineers grow through context, feedback, and practical guidance
+- 🎹 **Music**: Piano, South American music, and jazz
+- 📚 **Reading**: Technology, management, history, and philosophy
 
 ---
 
-✨ *“Great software is built not just with code, but with passion, dedication, and a commitment to continuous learning.”*  
+## 🌐 Languages
+
+![Portuguese](https://img.shields.io/badge/br%20Portuguese-Native-green)
+![English](https://img.shields.io/badge/us%20English-Fluent-blue)
+![Spanish](https://img.shields.io/badge/ar%20Spanish-Intermediate-yellow)
+![German](https://img.shields.io/badge/de%20German-Basic-lightgrey)
+
+---
+
+## 📊 GitHub Stats
+
+![Tiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=tiagoluzs&show_icons=true&theme=dracula)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoluzs&layout=compact&theme=dracula)
+
+---
+
+## 📫 Connect with Me
+
+- 🌐 [Website](https://www.tiagoluz.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/tiagoluzs/)
+- 🐙 [GitHub](https://github.com/tiagoluzs)
+- 🏅 [Credly](https://www.credly.com/users/tiago-luz/badges/credly)
+
+---
+
+✨ *“Great software is built through thoughtful engineering, continuous learning, and a clear understanding of the people it serves.”*
