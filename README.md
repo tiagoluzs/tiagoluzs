@@ -84,6 +84,7 @@ See my verified badges on [Credly](https://www.credly.com/users/tiago-luz/badges
 - 💼 [LinkedIn](https://www.linkedin.com/in/tiagoluzs/)
 - 🐙 [GitHub](https://github.com/tiagoluzs)
 - 🏅 [Credly](https://www.credly.com/users/tiago-luz/badges/credly)
+- 🧭 [Scrum.org](https://www.scrum.org/user/706403)
 
 ---
 
